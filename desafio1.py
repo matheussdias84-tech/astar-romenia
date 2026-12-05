@@ -11,7 +11,6 @@ for cidade in heuristica_bucareste:
 
 maior = 0
 par = None
-
 for cidade in mapa_romenia:
     for vizinho, custo in mapa_romenia[cidade]:
         if custo > maior:
